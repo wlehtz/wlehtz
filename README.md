@@ -1,4 +1,4 @@
-<a href="https://www.wlehtz.com.br"><img width="100%" src="assets/topo.svg" alt="Letícia Fantucci Medina — desenvolvedora front-end em formação, estudante de ADS. Faço interfaces com cuidado visual, do HTML à paleta de cores." /></a>
+<a href="https://www.wlehtz.com.br"><img width="100%" src="assets/topo.svg" alt="Letícia Fantucci Medina. Estudante de ADS, aprendendo front-end. Moro em Guarulhos, SP, e fotografo em filme." /></a>
 
 <p align="center">
   <a href="https://www.wlehtz.com.br"><img src="assets/botao-portfolio.svg" height="38" alt="Ver portfólio"></a>
@@ -9,15 +9,15 @@
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/titulo-projetos-escuro.svg"><img src="assets/titulo-projetos-claro.svg" height="72" alt="Projetos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/titulo-projetos-escuro.svg"><img src="assets/titulo-projetos-claro.svg" height="46" alt="Projetos"></picture>
 
 <a href="https://30poses.vercel.app"><img align="right" width="50%" src="assets/filme-1.svg" alt="Tela inicial do site 30 Poses"></a>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/quadro-1-escuro.svg"><img src="assets/quadro-1-claro.svg" height="38" alt="30 Poses"></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/quadro-1-escuro.svg"><img src="assets/quadro-1-claro.svg" height="36" alt="30 Poses"></picture></h3>
 
-<sub>HTML · CSS · JavaScript</sub>
+<sub>HTML, CSS e JavaScript</sub>
 
-Ensaio visual sobre fotografia analógica: nove "quadros" que comparam as trinta chances de um rolo de filme com o excesso de telas de hoje. Com 23 fotos minhas.
+Um site sobre fotografia analógica e sobre o tempo que a gente passa em tela. Tem 23 fotos minhas, tiradas em filme e sem edição.
 
 <a href="https://30poses.vercel.app"><img src="assets/botao-site.svg" height="34" alt="Ver site"></a> <a href="https://github.com/wlehtz/30poses"><img src="assets/botao-codigo.svg" height="34" alt="Ver código"></a>
 
@@ -25,11 +25,11 @@ Ensaio visual sobre fotografia analógica: nove "quadros" que comparam as trinta
 
 <a href="https://www.wlehtz.com.br/demo-filtro.html"><img align="right" width="50%" src="assets/filme-2.svg" alt="Prédios no centro de São Paulo, metade original e metade com o filtro"></a>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/quadro-2-escuro.svg"><img src="assets/quadro-2-claro.svg" height="38" alt="Filtro Analógico"></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/quadro-2-escuro.svg"><img src="assets/quadro-2-claro.svg" height="36" alt="Filtro Analógico"></picture></h3>
 
-<sub>Python · Pillow</sub>
+<sub>Python com Pillow</sub>
 
-Script que dá cara de câmera de filme dos anos 90 a uma foto digital: cores desbotadas, vinheta, granulado e o carimbo de data laranja no canto.
+Um script que deixa foto digital com cara de câmera dos anos 90, até com a data laranja no canto. Dá para testar no navegador.
 
 <a href="https://www.wlehtz.com.br/demo-filtro.html"><img src="assets/botao-testar.svg" height="34" alt="Testar com sua foto"></a> <a href="https://github.com/wlehtz/filtro-analogico"><img src="assets/botao-codigo.svg" height="34" alt="Ver código"></a>
 
@@ -37,11 +37,11 @@ Script que dá cara de câmera de filme dos anos 90 a uma foto digital: cores de
 
 <a href="https://www.wlehtz.com.br/demo-paleta.html"><img align="right" width="50%" src="assets/filme-3.svg" alt="Foto de uma mão segurando um copo de café e a paleta de cinco cores extraída dela"></a>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/quadro-3-escuro.svg"><img src="assets/quadro-3-claro.svg" height="38" alt="Paleta de Cores"></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/quadro-3-escuro.svg"><img src="assets/quadro-3-claro.svg" height="36" alt="Paleta de Cores"></picture></h3>
 
-<sub>Python · Pillow</sub>
+<sub>Python com Pillow</sub>
 
-Extrai as cores dominantes de uma foto e gera uma paleta com os códigos hexadecimais, descartando tons quase iguais.
+Você escolhe uma foto e ele mostra as cores principais, com o código de cada uma. Também dá para testar no navegador.
 
 <a href="https://www.wlehtz.com.br/demo-paleta.html"><img src="assets/botao-testar.svg" height="34" alt="Testar com sua foto"></a> <a href="https://github.com/wlehtz/paleta-de-cores"><img src="assets/botao-codigo.svg" height="34" alt="Ver código"></a>
 
@@ -49,37 +49,13 @@ Extrai as cores dominantes de uma foto e gera uma paleta com os códigos hexadec
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/titulo-sobre-escuro.svg"><img src="assets/titulo-sobre-claro.svg" height="72" alt="Da organização ao código"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/titulo-sobre-escuro.svg"><img src="assets/titulo-sobre-claro.svg" height="46" alt="Sobre mim"></picture>
 
-Estudo Análise e Desenvolvimento de Sistemas na Cruzeiro do Sul, com conclusão prevista para 2027, e procuro minha **primeira oportunidade em TI, de preferência em front-end**.
+Estou cursando Análise e Desenvolvimento de Sistemas na Cruzeiro do Sul e termino em 2027. Procuro minha primeira vaga em TI, de preferência em front-end.
 
-Antes do código, trabalhei na recepção do Hospital Nipo-Brasileiro e do Femme Laboratório da Mulher. Foi ali que aprendi a explicar as coisas com clareza e a não deixar detalhe escapar.
+Antes disso trabalhei com atendimento, principalmente em recepção de hospital e laboratório. Também fiz o técnico em Modelagem do Vestuário na ETEC.
 
-Também sou técnica em Modelagem do Vestuário pela ETEC — é de lá que vem meu olho para cor, forma e acabamento.
-
-**Código**
-
-<p>
-  <img src="assets/chip-html.svg" height="30" alt="HTML">
-  <img src="assets/chip-css.svg" height="30" alt="CSS">
-  <img src="assets/chip-javascript.svg" height="30" alt="JavaScript">
-  <img src="assets/chip-python.svg" height="30" alt="Python">
-  <img src="assets/chip-git.svg" height="30" alt="Git">
-</p>
-
-**Visual**
-
-<p>
-  <img src="assets/chip-canva.svg" height="30" alt="Canva">
-  <img src="assets/chip-photoshop.svg" height="30" alt="Photoshop">
-  <img src="assets/chip-illustrator.svg" height="30" alt="Illustrator">
-  <img src="assets/chip-coreldraw.svg" height="30" alt="CorelDRAW">
-  <img src="assets/chip-audaces-moldes.svg" height="30" alt="Audaces Moldes">
-</p>
-
-**Atendimento e organização** — comunicação clara e empática, organização de documentos e rotinas
-
-**Idiomas** — português nativo e inglês intermediário ([certificado EF SET](https://cert.efset.org/rr5FLS))
+Uso HTML, CSS, JavaScript, Python e Git. Na parte visual, Photoshop, Illustrator, Canva, CorelDRAW e Audaces Moldes. Meu inglês é intermediário ([certificado EF SET](https://cert.efset.org/rr5FLS)).
 
 <details>
 <summary><b>Experiência e formação</b></summary>
@@ -88,14 +64,10 @@ Também sou técnica em Modelagem do Vestuário pela ETEC — é de lá que vem 
 
 | Quando | Onde | O quê |
 |:--|:--|:--|
-| 2025 – 2026 | Hospital Nipo-Brasileiro | Recepcionista / Atendente |
+| 2025 a 2026 | Hospital Nipo-Brasileiro | Recepcionista / Atendente |
 | 2024 | More Core Division | Apoio de Vendas e Estoque |
-| 2023 – 2024 | Femme Laboratório da Mulher | Recepcionista / Atendente |
-| 2026 – 2027 (previsão) | Cruzeiro do Sul | Análise e Desenvolvimento de Sistemas |
-| 2022 – 2024 | ETEC | Ensino Médio e Técnico em Modelagem do Vestuário |
+| 2023 a 2024 | Femme Laboratório da Mulher | Recepcionista / Atendente |
+| 2026 a 2027 (previsão) | Cruzeiro do Sul | Análise e Desenvolvimento de Sistemas |
+| 2022 a 2024 | ETEC | Ensino Médio e Técnico em Modelagem do Vestuário |
 
 </details>
-
-<br>
-
-<a href="mailto:elar450@gmail.com"><img width="100%" src="assets/rodape.svg" alt="Vamos conversar? Guarulhos, SP" /></a>
