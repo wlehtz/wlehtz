@@ -7,6 +7,8 @@
   <a href="mailto:elar450@gmail.com"><img src="assets/botao-email.svg" height="38" alt="E-mail: elar450@gmail.com"></a>
 </p>
 
+Oi, eu sou a Letícia. Estudo Análise e Desenvolvimento de Sistemas e faço sites e scripts, alguns deles com fotografia no meio. Estou procurando minha primeira vaga em TI, de preferência em front-end. Se você tem uma, [me escreve](mailto:elar450@gmail.com).
+
 <br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/titulo-projetos-escuro.svg"><img src="assets/titulo-projetos-claro.svg" height="46" alt="Projetos"></picture>
@@ -19,6 +21,8 @@
 
 Um site sobre fotografia analógica e sobre o tempo que a gente passa em tela. Tem 23 fotos minhas, tiradas em filme e sem edição.
 
+Fiz sozinha, do design à publicação. Conforme você rola a página, um contador mostra em qual dos 9 quadros está, e os furos do filme na lateral se ajustam ao tamanho da tela.
+
 <a href="https://30poses.vercel.app"><img src="assets/botao-site.svg" height="34" alt="Ver site"></a> <a href="https://github.com/wlehtz/30poses"><img src="assets/botao-codigo.svg" height="34" alt="Ver código"></a>
 
 <br clear="both">
@@ -29,7 +33,9 @@ Um site sobre fotografia analógica e sobre o tempo que a gente passa em tela. T
 
 <sub>Python com Pillow</sub>
 
-Um script que deixa foto digital com cara de câmera dos anos 90, até com a data laranja no canto. Dá para testar no navegador.
+Um script que deixa foto digital com cara de câmera dos anos 90, até com a data laranja no canto.
+
+Ele desbota as cores, escurece as bordas, coloca o granulado e carimba a data. Dá para escolher a força do efeito. Também fiz uma versão em JavaScript para testar no navegador, e a foto não sai do seu computador.
 
 <a href="https://www.wlehtz.com.br/demo-filtro.html"><img src="assets/botao-testar.svg" height="34" alt="Testar com sua foto"></a> <a href="https://github.com/wlehtz/filtro-analogico"><img src="assets/botao-codigo.svg" height="34" alt="Ver código"></a>
 
@@ -41,21 +47,37 @@ Um script que deixa foto digital com cara de câmera dos anos 90, até com a dat
 
 <sub>Python com Pillow</sub>
 
-Você escolhe uma foto e ele mostra as cores principais, com o código de cada uma. Também dá para testar no navegador.
+Você escolhe uma foto e ele mostra as cores principais, com o código de cada uma.
+
+Para a paleta não vir com dois verdes quase iguais, o script separa mais cores do que precisa e descarta as parecidas. Também tem versão para testar no navegador.
 
 <a href="https://www.wlehtz.com.br/demo-paleta.html"><img src="assets/botao-testar.svg" height="34" alt="Testar com sua foto"></a> <a href="https://github.com/wlehtz/paleta-de-cores"><img src="assets/botao-codigo.svg" height="34" alt="Ver código"></a>
 
 <br clear="both">
 
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titulo-outros-escuro.svg"><img src="assets/titulo-outros-claro.svg" height="36" alt="Outros projetos"></picture></h3>
+
+- **[Ada Lovelace](https://ada-lovelace-lac.vercel.app)**: meu primeiro site, feito no curso da Programaria. Conta a história da Ada e por que ela é importante para a programação. [Código](https://github.com/wlehtz/AdaLovelace)
+- **[MoneyQuest](https://moneyquest-six.vercel.app)**: controle financeiro em forma de jogo, com níveis, missões e metas para guardar dinheiro. [Código](https://github.com/wlehtz/Moneyquest)
+- **[EndoTrack](https://endotrack-alpha.vercel.app)**: site para acompanhar e organizar dados, feito com apoio da IA do Replit. [Código](https://github.com/wlehtz/endotrack)
+
 <br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/titulo-sobre-escuro.svg"><img src="assets/titulo-sobre-claro.svg" height="46" alt="Sobre mim"></picture>
 
-Estou cursando Análise e Desenvolvimento de Sistemas na Cruzeiro do Sul e termino em 2027. Procuro minha primeira vaga em TI, de preferência em front-end.
+Estou cursando Análise e Desenvolvimento de Sistemas na Cruzeiro do Sul e termino em 2027. Depois quero cursar Comunicação Visual.
 
-Antes disso trabalhei com atendimento, principalmente em recepção de hospital e laboratório. Também fiz o técnico em Modelagem do Vestuário na ETEC.
+Antes disso trabalhei com atendimento, principalmente em recepção de hospital e laboratório. Eu atendia pacientes, fazia cadastro, conferia documentos e lidava com convênio. Lá aprendi a explicar as coisas com clareza e a prestar atenção nos detalhes.
 
-Uso HTML, CSS, JavaScript, Python e Git. Na parte visual, Photoshop, Illustrator, Canva, CorelDRAW e Audaces Moldes. Meu inglês é intermediário ([certificado EF SET](https://cert.efset.org/rr5FLS)).
+Também fiz o técnico em Modelagem do Vestuário na ETEC, e uso até hoje o que aprendi lá sobre cor e forma.
+
+Nas horas vagas fotografo em filme. Comprei minha câmera em um laboratório no centro de São Paulo e é lá que revelo os rolos. As fotos do 30 Poses saíram daí.
+
+**O que eu uso**
+
+- Código: HTML, CSS, JavaScript, Python e Git
+- Visual: Photoshop, Illustrator, Canva, CorelDRAW e Audaces Moldes
+- Inglês: intermediário ([certificado EF SET](https://cert.efset.org/rr5FLS))
 
 <details>
 <summary><b>Experiência e formação</b></summary>
@@ -71,3 +93,16 @@ Uso HTML, CSS, JavaScript, Python e Git. Na parte visual, Photoshop, Illustrator
 | 2022 a 2024 | ETEC | Ensino Médio e Técnico em Modelagem do Vestuário |
 
 </details>
+
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/titulo-contato-escuro.svg"><img src="assets/titulo-contato-claro.svg" height="46" alt="Fale comigo"></picture>
+
+Tem uma vaga de entrada em TI? Quer conversar sobre um projeto, dar uma opinião sobre algum dos meus ou só falar de fotografia? Pode me escrever.
+
+<p>
+  <a href="mailto:elar450@gmail.com"><img src="assets/botao-escrever.svg" height="38" alt="Me mande um e-mail"></a>
+  <a href="https://www.linkedin.com/in/let%C3%ADcia-fantucci-medina"><img src="assets/botao-linkedin.svg" height="38" alt="LinkedIn"></a>
+</p>
+
+elar450@gmail.com
