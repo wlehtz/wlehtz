@@ -1,72 +1,55 @@
 <a href="https://www.wlehtz.com.br"><img width="100%" src="assets/topo.svg" alt="Letícia Fantucci Medina — desenvolvedora front-end em formação, estudante de ADS. Faço interfaces com cuidado visual, do HTML à paleta de cores." /></a>
 
 <p align="center">
-  <a href="https://www.wlehtz.com.br"><b>Portfólio</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/let%C3%ADcia-fantucci-medina">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:elar450@gmail.com">elar450@gmail.com</a> &nbsp;·&nbsp;
-  <a href="https://www.wlehtz.com.br/assets/cv-leticia-fantucci-medina.pdf">Currículo (PDF)</a>
+  <a href="https://www.wlehtz.com.br"><img src="assets/botao-portfolio.svg" height="38" alt="Ver portfólio"></a>
+  <a href="https://www.wlehtz.com.br/assets/cv-leticia-fantucci-medina.pdf"><img src="assets/botao-curriculo.svg" height="38" alt="Currículo (PDF)"></a>
+  <a href="https://www.linkedin.com/in/let%C3%ADcia-fantucci-medina"><img src="assets/botao-linkedin.svg" height="38" alt="LinkedIn"></a>
+  <a href="mailto:elar450@gmail.com"><img src="assets/botao-email.svg" height="38" alt="E-mail: elar450@gmail.com"></a>
 </p>
 
-## Projetos
+<br>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/titulo-projetos-escuro.svg"><img src="assets/titulo-projetos-claro.svg" height="72" alt="Projetos"></picture>
 
-<sub>QUADRO 01 / 03</sub>
+<a href="https://30poses.vercel.app"><img align="right" width="50%" src="assets/filme-1.svg" alt="Tela inicial do site 30 Poses"></a>
 
-### 30 Poses
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/quadro-1-escuro.svg"><img src="assets/quadro-1-claro.svg" height="38" alt="30 Poses"></picture></h3>
 
-`HTML` `CSS` `JavaScript`
+<sub>HTML · CSS · JavaScript</sub>
 
-Ensaio visual sobre fotografia analógica em página única: nove "quadros" que comparam as trinta chances de um rolo de filme com o excesso de telas de hoje. Com 23 fotos minhas.
+Ensaio visual sobre fotografia analógica: nove "quadros" que comparam as trinta chances de um rolo de filme com o excesso de telas de hoje. Com 23 fotos minhas.
 
-[Ver site](https://30poses.vercel.app) · [Ver código](https://github.com/wlehtz/30poses)
+<a href="https://30poses.vercel.app"><img src="assets/botao-site.svg" height="34" alt="Ver site"></a> <a href="https://github.com/wlehtz/30poses"><img src="assets/botao-codigo.svg" height="34" alt="Ver código"></a>
 
-</td>
-<td width="50%">
-<a href="https://30poses.vercel.app"><img width="100%" src="assets/30poses.jpg" alt="Tela inicial do site 30 Poses" /></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<br clear="both">
 
-<sub>QUADRO 02 / 03</sub>
+<a href="https://www.wlehtz.com.br/demo-filtro.html"><img align="right" width="50%" src="assets/filme-2.svg" alt="Prédios no centro de São Paulo, metade original e metade com o filtro"></a>
 
-### Filtro Analógico
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/quadro-2-escuro.svg"><img src="assets/quadro-2-claro.svg" height="38" alt="Filtro Analógico"></picture></h3>
 
-`Python` `Pillow`
+<sub>Python · Pillow</sub>
 
 Script que dá cara de câmera de filme dos anos 90 a uma foto digital: cores desbotadas, vinheta, granulado e o carimbo de data laranja no canto.
 
-[Testar com sua foto](https://www.wlehtz.com.br/demo-filtro.html) · [Ver código](https://github.com/wlehtz/filtro-analogico)
+<a href="https://www.wlehtz.com.br/demo-filtro.html"><img src="assets/botao-testar.svg" height="34" alt="Testar com sua foto"></a> <a href="https://github.com/wlehtz/filtro-analogico"><img src="assets/botao-codigo.svg" height="34" alt="Ver código"></a>
 
-</td>
-<td width="50%">
-<a href="https://www.wlehtz.com.br/demo-filtro.html"><img width="100%" src="assets/filtro-analogico.jpg" alt="Foto de prédios no centro de São Paulo, metade original e metade com o filtro analógico" /></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<br clear="both">
 
-<sub>QUADRO 03 / 03</sub>
+<a href="https://www.wlehtz.com.br/demo-paleta.html"><img align="right" width="50%" src="assets/filme-3.svg" alt="Foto de uma mão segurando um copo de café e a paleta de cinco cores extraída dela"></a>
 
-### Paleta de Cores
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/quadro-3-escuro.svg"><img src="assets/quadro-3-claro.svg" height="38" alt="Paleta de Cores"></picture></h3>
 
-`Python` `Pillow`
+<sub>Python · Pillow</sub>
 
 Extrai as cores dominantes de uma foto e gera uma paleta com os códigos hexadecimais, descartando tons quase iguais.
 
-[Testar com sua foto](https://www.wlehtz.com.br/demo-paleta.html) · [Ver código](https://github.com/wlehtz/paleta-de-cores)
+<a href="https://www.wlehtz.com.br/demo-paleta.html"><img src="assets/botao-testar.svg" height="34" alt="Testar com sua foto"></a> <a href="https://github.com/wlehtz/paleta-de-cores"><img src="assets/botao-codigo.svg" height="34" alt="Ver código"></a>
 
-</td>
-<td width="50%">
-<a href="https://www.wlehtz.com.br/demo-paleta.html"><img width="100%" src="assets/paleta-de-cores.jpg" alt="Foto analógica de uma mão segurando um copo de café e, abaixo, a paleta de cinco cores extraída dela" /></a>
-</td>
-</tr>
-</table>
+<br clear="both">
 
-## Da organização ao código
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/titulo-sobre-escuro.svg"><img src="assets/titulo-sobre-claro.svg" height="72" alt="Da organização ao código"></picture>
 
 Estudo Análise e Desenvolvimento de Sistemas na Cruzeiro do Sul, com conclusão prevista para 2027, e procuro minha **primeira oportunidade em TI, de preferência em front-end**.
 
@@ -74,12 +57,29 @@ Antes do código, trabalhei na recepção do Hospital Nipo-Brasileiro e do Femme
 
 Também sou técnica em Modelagem do Vestuário pela ETEC — é de lá que vem meu olho para cor, forma e acabamento.
 
-<table>
-<tr><td><b>Código</b></td><td>HTML, CSS, JavaScript · Python · Git</td></tr>
-<tr><td><b>Visual</b></td><td>Canva, Photoshop, Illustrator · CorelDRAW · Audaces Moldes</td></tr>
-<tr><td><b>Atendimento e organização</b></td><td>Comunicação clara e empática · Organização de documentos e rotinas</td></tr>
-<tr><td><b>Idiomas</b></td><td>Português nativo · Inglês intermediário (<a href="https://cert.efset.org/rr5FLS">certificado EF SET</a>)</td></tr>
-</table>
+**Código**
+
+<p>
+  <img src="assets/chip-html.svg" height="30" alt="HTML">
+  <img src="assets/chip-css.svg" height="30" alt="CSS">
+  <img src="assets/chip-javascript.svg" height="30" alt="JavaScript">
+  <img src="assets/chip-python.svg" height="30" alt="Python">
+  <img src="assets/chip-git.svg" height="30" alt="Git">
+</p>
+
+**Visual**
+
+<p>
+  <img src="assets/chip-canva.svg" height="30" alt="Canva">
+  <img src="assets/chip-photoshop.svg" height="30" alt="Photoshop">
+  <img src="assets/chip-illustrator.svg" height="30" alt="Illustrator">
+  <img src="assets/chip-coreldraw.svg" height="30" alt="CorelDRAW">
+  <img src="assets/chip-audaces-moldes.svg" height="30" alt="Audaces Moldes">
+</p>
+
+**Atendimento e organização** — comunicação clara e empática, organização de documentos e rotinas
+
+**Idiomas** — português nativo e inglês intermediário ([certificado EF SET](https://cert.efset.org/rr5FLS))
 
 <details>
 <summary><b>Experiência e formação</b></summary>
